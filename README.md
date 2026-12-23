@@ -1,16 +1,30 @@
-## Hi there 👋
+# Guy Saltsman
 
-<!--
-**saltsmanguy2005/saltsmanguy2005** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Information Science student at the University of Maryland (May 2027) and IT intern with UMD Athletics. I work across data engineering, analytics, cloud infrastructure, network operations and cybersecurity.
 
-Here are some ideas to get you started:
+## Technical focus
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **Data:** Python, SQL, Microsoft Fabric, Power BI, Azure SQL, PostgreSQL, Supabase
+- **Cloud and automation:** Azure, AWS S3, Azure DevOps, REST APIs, Power Automate
+- **Infrastructure:** PRTG, Jamf, Cisco IOS, Linux, network security
+
+## Project portfolio
+
+Project repositories and documentation will be added here as they are prepared for public release.
+
+| Project | Focus |
+| --- | --- |
+| Volleyball Bench Analytics Dashboard | Offline-first sports analytics |
+| Track Log | Athlete recruiting and performance comparison |
+| HoopCompare | NBA player analytics |
+| Apache Open-Source Analytics | Contributor activity and sustainability research |
+| Arctic Climate Computing | Climate data analysis and research |
+| SQL Database and Transaction Analysis | Relational modeling and reporting |
+
+Professional work at UMD Athletics includes data pipeline development, reporting, network monitoring and workflow automation. Only authorized, non-confidential examples will be shared publicly.
+
+## Connect
+
+[LinkedIn](https://www.linkedin.com/in/guy-saltsman-56b725284/)
+
+Seeking full-time data, technology consulting, cloud and cybersecurity opportunities beginning June 2027.
