@@ -16,10 +16,10 @@ Project repositories and documentation will be added here as they are prepared f
 | --- | --- |
 | Volleyball Bench Analytics Dashboard | Offline-first sports analytics |
 | Track Log | Athlete recruiting and performance comparison |
-| HoopCompare | NBA player analytics |
-| Apache Open-Source Analytics | Contributor activity and sustainability research |
+| Apache Developer Network Analysis | Python, network centrality, clustering |
 | Arctic Climate Computing | Climate data analysis and research |
-| SQL Database and Transaction Analysis | Relational modeling and reporting |
+| SQL Library Database | Relational data modeling and querying |
+| Restaurant Transaction Analysis | Data analysis and reporting |
 
 Professional work at UMD Athletics includes data pipeline development, reporting, network monitoring and workflow automation. Only authorized, non-confidential examples will be shared publicly.
 
